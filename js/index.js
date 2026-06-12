@@ -498,7 +498,7 @@ document.addEventListener("keydown",function(e){
 
     switch(e.key){
 
-        case "ArrowUp":
+        case "w":
 
             if(!chocarPared(
                 jugador.x,
@@ -509,7 +509,7 @@ document.addEventListener("keydown",function(e){
 
         break;
 
-        case "ArrowDown":
+        case "s":
 
             if(!chocarPared(
                 jugador.x,
@@ -520,7 +520,7 @@ document.addEventListener("keydown",function(e){
 
         break;
 
-        case "ArrowLeft":
+        case "a":
 
             if(!chocarPared(
                 jugador.x-TAM,
@@ -531,7 +531,7 @@ document.addEventListener("keydown",function(e){
 
         break;
 
-        case "ArrowRight":
+        case "d":
 
             if(!chocarPared(
                 jugador.x+TAM,
